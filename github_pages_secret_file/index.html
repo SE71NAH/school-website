@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restricted Vault Access</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="login-body">
+  <div class="ambient-grid"></div>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <main class="page-shell">
+    <section class="hero-card glass">
+      <div class="topline">
+        <span class="pill red">CONFIDENTIAL</span>
+        <span class="pill ghost">THREAT LEVEL: ELEVATED</span>
+      </div>
+
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow">SECURE NETWORK // VAULT NODE 07</div>
+          <h1>RESTRICTED<br>VAULT ACCESS</h1>
+          <p class="lead">
+            An encrypted classroom file has been locked behind a classified access gate.
+            Only codebreakers with the correct password can breach the system.
+          </p>
+
+          <div class="intel-block">
+            <div class="intel-title">MISSION BRIEF</div>
+            <ul>
+              <li>Decode the hidden message from your lesson clues.</li>
+              <li>Recover the final password.</li>
+              <li>Enter it below to unlock the secret file.</li>
+            </ul>
+          </div>
+
+          <div class="status-strip">
+            <div class="status-box">
+              <span class="mini-label">FILE STATUS</span>
+              <span class="mini-value danger flicker">LOCKED</span>
+            </div>
+            <div class="status-box">
+              <span class="mini-label">ACCESS CHANNEL</span>
+              <span class="mini-value">PASSWORD GATE</span>
+            </div>
+            <div class="status-box">
+              <span class="mini-label">SECURITY</span>
+              <span class="mini-value">ACTIVE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-column glass-inner">
+          <div class="terminal-head">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="terminal-label">AUTHENTICATION TERMINAL</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="terminal-line muted">&gt; awaiting authorised codebreaker...</div>
+            <div class="terminal-line">&gt; password hint recovered from final clue chain</div>
+            <div class="terminal-line accent">&gt; enter access phrase to continue</div>
+          </div>
+
+          <form id="loginForm" class="password-form" autocomplete="off">
+            <label for="password">ENTER PASSWORD</label>
+            <div class="input-stack">
+              <input id="password" name="password" type="password" spellcheck="false" maxlength="20" placeholder="ACCESS PHRASE" />
+              <button type="submit">INITIATE BREACH</button>
+            </div>
+          </form>
+
+          <p id="message" class="message" aria-live="polite"></p>
+
+          <div class="auth-footer">
+            <span>AUTH MODE: CLASSIFIED</span>
+            <span>MONITORING: LIVE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
